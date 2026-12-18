@@ -73,13 +73,9 @@ export const WalletGrid: React.FC<WalletGridProps> = ({
                 <h3 className="text-sm sm:text-base font-bold text-[#0E2424] dark:text-[#F3F8F8] leading-snug truncate">
                   {wallet.name}
                 </h3>
-                {isHaseb && wallet.accountNumber ? (
-                  <p className="text-[11px] text-[#547070] dark:text-[#8FA8A8] mt-0.5 truncate">
-                    <span>{wallet.beneficiaryName}</span>
-                    <span className="mx-1 opacity-60">·</span>
-                    <span dir="ltr" className="font-mono font-semibold text-[#164242] dark:text-[#D5E8E8]">
-                      {wallet.accountNumber}
-                    </span>
+                {isHaseb ? (
+                  <p className="text-[11px] font-medium text-[#547070] dark:text-[#8FA8A8] mt-0.5 truncate">
+                    {wallet.beneficiaryName}
                   </p>
                 ) : (
                   <p className="text-[11px] text-[#547070] dark:text-[#8FA8A8] mt-0.5 truncate">

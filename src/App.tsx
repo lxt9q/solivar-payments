@@ -128,7 +128,7 @@ export const App: React.FC = () => {
   return (
     <div className="min-h-screen solivar-grid-bg relative overflow-x-clip flex flex-col">
       {/* Sticky Matte Luxury Header */}
-      <header className="relative z-20 border-b border-[#DCE7E7] dark:border-[#1E3333] bg-[#F7FAFA]/90 dark:bg-[#0A1414]/90 backdrop-blur-md sticky top-0">
+      <header className="relative z-20 border-b border-[#C6D9D9] dark:border-[#1E3333] bg-[#ECF3F3]/92 dark:bg-[#0A1414]/90 backdrop-blur-md sticky top-0">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-3 sm:py-3.5 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <SolivarLogo className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" />
@@ -305,7 +305,7 @@ export const App: React.FC = () => {
       </main>
 
       {/* Clean Minimal Footer */}
-      <footer className="relative z-10 border-t border-[#DCE7E7] dark:border-[#1E3333] bg-white/90 dark:bg-[#0B1616]/95 backdrop-blur-md">
+      <footer className="relative z-10 border-t border-[#C6D9D9] dark:border-[#1E3333] bg-[#EEF5F5]/95 dark:bg-[#0B1616]/95 backdrop-blur-md">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-5">
             {/* Store Identity */}

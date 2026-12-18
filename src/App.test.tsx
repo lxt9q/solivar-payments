@@ -93,7 +93,8 @@ describe('Solivar Payments App', () => {
     // نقطة حاسب is a compact square card with 2224617 visible
     expect(gridCards[0]).toHaveClass('solivar-card-interactive');
     expect(within(gridCards[0]).getByText('نقطة حاسب')).toBeInTheDocument();
-    expect(within(gridCards[0]).getByText('2224617')).toBeInTheDocument();
+    expect(within(gridCards[0]).getByText('Solivar Store')).toBeInTheDocument();
+    expect(within(gridCards[0]).queryByText('2224617')).not.toBeInTheDocument();
 
     // "الأكثر استخداماً" badge is ONLY on Jaib (جيب)
     expect(within(gridCards[1]).getByText('الأكثر استخداماً')).toBeInTheDocument();

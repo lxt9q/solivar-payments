@@ -76,14 +76,9 @@ export const KuraimiTransferCard: React.FC<KuraimiTransferCardProps> = ({
             />
           </div>
           <div className="min-w-0">
-            <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="text-base sm:text-xl font-bold text-[#0E2424] dark:text-[#F3F8F8] leading-tight">
-                {method.name}
-              </h2>
-              <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[10.5px] font-semibold bg-[#6D28D9]/10 text-[#5B21B6] dark:bg-[#6D28D9]/20 dark:text-[#DDD6FE] border border-[#6D28D9]/20">
-                3 عملات
-              </span>
-            </div>
+            <h2 className="text-base sm:text-xl font-bold text-[#0E2424] dark:text-[#F3F8F8] leading-tight">
+              {method.name}
+            </h2>
             <p className="text-xs sm:text-sm text-[#547070] dark:text-[#8FA8A8] mt-0.5 truncate">
               {method.subtitle}
             </p>
