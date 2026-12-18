@@ -286,11 +286,9 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
     androidScheme: 'bnc://app.binance.com/payment/send',
     iosAppId: '1436799971',
     iosScheme: 'bnc://app.binance.com/payment/send',
-    // ضع رابط الاستلام المباشر من Binance Pay هنا ليفتح شاشة الدفع محددة لـ Solivar Store مباشرة:
-    // مثال: directPayUrl: 'https://app.binance.com/uni-qr/XXXXXXXX',
-    directPayUrl: '',
+    directPayUrl: 'https://app.binance.com/uni-qr/CYANWvpu',
     inAppSteps:
-      'تم نسخ Binance ID (1006024449) ← افتح Binance ← Pay ← إرسال (Send) ← الصق المعرّف',
+      'تم نسخ Binance ID (1006024449) — يفتح تطبيق Binance مباشرة على شاشة الدفع لـ Solivar Store، فقط أدخل المبلغ وأكّد التحويل',
   },
 ];
 

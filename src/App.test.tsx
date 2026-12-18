@@ -132,7 +132,7 @@ describe('Solivar Payments App', () => {
 
     const binanceCard = binanceHeading.closest('article')!;
     const binanceCta = within(binanceCard).getByRole('button', {
-      name: 'نسخ وفتح Binance',
+      name: 'فتح الدفع المباشر',
     });
     expect(binanceCta.style.getPropertyValue('--brand-bg')).toBe('#F0B90B');
     expect(binanceCta.style.getPropertyValue('--brand-text')).toBe('#111827');

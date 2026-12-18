@@ -73,7 +73,10 @@ describe('buildAndroidIntentUrl', () => {
   });
 
   it('builds Binance Pay send-screen intent with bnc scheme, package, and Play Store fallback', () => {
-    const binance = getMethod('binance-pay');
+    const binance: PaymentMethod = {
+      ...getMethod('binance-pay'),
+      directPayUrl: '',
+    };
     const url = buildAndroidIntentUrl(binance);
     expect(url).toBe(
       'intent://app.binance.com/payment/send#Intent;scheme=bnc;package=com.binance.dev;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.binance.dev;end'
@@ -229,7 +232,10 @@ describe('copyAndOpenApp', () => {
     });
     const navigate = vi.fn();
 
-    const binance = getMethod('binance-pay');
+    const binance: PaymentMethod = {
+      ...getMethod('binance-pay'),
+      directPayUrl: '',
+    };
     const res = await copyAndOpenApp(binance, {
       userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X)',
       navigate,
@@ -265,7 +271,13 @@ describe('copyAndOpenApp', () => {
       directPayUrl: 'https://app.binance.com/uni-qr/solivar-test',
     };
 
-    expect(hasValidDirectPayUrl(getMethod('binance-pay'))).toBe(false);
+    const binanceWithoutDirect: PaymentMethod = {
+      ...getMethod('binance-pay'),
+      directPayUrl: '',
+    };
+
+    expect(hasValidDirectPayUrl(binanceWithoutDirect)).toBe(false);
+    expect(hasValidDirectPayUrl(getMethod('binance-pay'))).toBe(true);
     expect(hasValidDirectPayUrl(binanceWithDirect)).toBe(true);
 
     const res = await copyAndOpenApp(binanceWithDirect, {
@@ -314,7 +326,10 @@ describe('copyAndOpenApp', () => {
     const removeDocSpy = vi.spyOn(document, 'removeEventListener');
     const navigate = vi.fn();
 
-    const binance = getMethod('binance-pay');
+    const binance: PaymentMethod = {
+      ...getMethod('binance-pay'),
+      directPayUrl: '',
+    };
     await copyAndOpenApp(binance, {
       userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)',
       navigate,
